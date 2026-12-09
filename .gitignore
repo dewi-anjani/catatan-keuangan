@@ -1,0 +1,8 @@
+
+koneksi.php
+.env
+*.sql
+*.log
+.DS_Store
+Thumbs.db
+test.php
